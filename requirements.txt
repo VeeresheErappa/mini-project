@@ -1,6 +1,6 @@
-streamlit==1.31.1
-sentence-transformers==2.2.2
-chromadb==0.4.22
+streamlit
+sentence-transformers
+chromadb
 torch
 numpy
 pandas
